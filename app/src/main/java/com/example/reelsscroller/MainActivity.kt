@@ -19,8 +19,8 @@ class MainActivity : AppCompatActivity() {
             setPadding(48, 48, 48, 48)
         }
 
-        val text = TextView(this).apply {
-            text = "1. Neeche button dabao.\n2. Reels Scroller ko chalu karo.\n3. Instagram Reels kholo. Ye apne aap scroll karega."
+        val description = TextView(this).apply {
+            this.text = "1. Neeche button dabao.\n2. Reels Scroller ko chalu karo.\n3. Instagram Reels kholo. Ye apne aap scroll karega."
             textSize = 18f
         }
 
@@ -31,7 +31,7 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
-        layout.addView(text)
+        layout.addView(description)
         layout.addView(button)
         setContentView(layout)
     }
